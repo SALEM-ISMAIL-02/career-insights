@@ -1,0 +1,130 @@
+{
+  "jobs": [
+    {
+      "id": "li-4336880999",
+      "site": "linkedin",
+      "title": "Senior Frontend Developer – Next.js / React / UI Perfectionist",
+      "company": "TRVL CODE",
+      "location": "Sousse, Sousse, Tunisia",
+      "date_posted": 1763424000000,
+      "job_url": "https://www.linkedin.com/jobs/view/4336880999",
+      "is_remote": false,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null
+    },
+    {
+      "id": "li-4341197981",
+      "site": "linkedin",
+      "title": "Senior Angular Front-End Developer H/F",
+      "company": "EY",
+      "location": "Tunis, Tunisia",
+      "date_posted": 1763424000000,
+      "job_url": "https://www.linkedin.com/jobs/view/4341197981",
+      "is_remote": false,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null
+    },
+    {
+      "id": "li-4340940045",
+      "site": "linkedin",
+      "title": "Ruby on Rails Developer",
+      "company": "LOOP",
+      "location": "Sousse, Sousse, Tunisia",
+      "date_posted": 1763251200000,
+      "job_url": "https://www.linkedin.com/jobs/view/4340940045",
+      "is_remote": false,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null
+    }
+  ],
+  "cv": {
+    "$schema": "https://freecv.org/schema/cv/v1.json",
+    "basics": {
+      "name": "ISMAIL SALEM",
+      "label": null,
+      "email": "ismail.salem.isitc@gmail.com",
+      "phone": "+216 50 171 751",
+      "image": null,
+      "summary": null,
+      "location": "Monastir, Benanne",
+      "url": null,
+      "profiles": []
+    },
+    "work": [
+      {
+        "company": "Xmall",
+        "position": "Mobile Developer / Full‑Stack Developer (PFE)",
+        "location": null,
+        "startDate": "2023-02",
+        "endDate": "2023-06",
+        "current": false,
+        "summary": null,
+        "highlights": []
+      },
+      {
+        "company": "EasyBank",
+        "position": "Backend Developer / Video Editor",
+        "location": null,
+        "startDate": "2023-11",
+        "endDate": "2025-06",
+        "current": false,
+        "summary": null,
+        "highlights": []
+      }
+    ],
+    "education": [
+      {
+        "institution": "ISITCOM, Hammem Sousse",
+        "degree": "Degree in Computer Science & Multimedia",
+        "field": "",
+        "startDate": "2022-09",
+        "endDate": "2024-07",
+        "score": null,
+        "summary": null,
+        "highlights": []
+      },
+      {
+        "institution": "EPI, Sahloul",
+        "degree": "Degree in Software Engineering",
+        "field": "",
+        "startDate": "2024-09",
+        "endDate": "2027-07",
+        "score": null,
+        "summary": null,
+        "highlights": []
+      }
+    ],
+    "skills": [
+      "Angular",
+      "SpringBoot",
+      "DotNet",
+      "FastApi",
+      "NestJS",
+      "Symfony",
+      "Flutter"
+    ],
+    "languages": [
+      { "language": "Arabic– Native", "fluency": "" },
+      { "language": "French – Intermediate (B1)", "fluency": "" },
+      { "language": "English – Advanced (C1)", "fluency": "" }
+    ],
+    "projects": [],
+    "certificates": [
+      { "name": "Responsive Web Design – FreeCodeCamp", "issuer": "", "date": "2022-12", "url": null },
+      { "name": "Introduction to Git – DataCamp", "issuer": "", "date": "2022-11", "url": null }
+    ],
+    "references": [],
+    "publications": [],
+    "awards": [],
+    "interests": [],
+    "volunteer": [],
+    "meta": {
+      "version": "1.2",
+      "lastModified": "2026-06-06",
+      "generator": "cv_analyser"
+    }
+  }
+}

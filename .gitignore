@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+virtualenv/
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+*.key
+*.pem
+*.cert
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+*.htmlcov
+nosetests.xml
+*.report.xml
+
+# IDE & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Type checking
+.pytype/
+mypy_cache/
+dmypy.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.dmg
+*.app
+
+# Jupyter (if used for exploration)
+.ipynb_checkpoints/
+
+# Ollama model cache (if downloaded locally)
+ollama_cache/
+
+# Misc
+*.bak
+*.orig

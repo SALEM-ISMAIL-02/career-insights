@@ -1,0 +1,124 @@
+{
+  "$schema": "https://freecv.org/schema/cv/v1.json",
+  "basics": {
+    "name": "ISMAIL SALEM",
+    "label": null,
+    "email": "ismail.salem.isitc@gmail.com",
+    "phone": "+216 50 171 751",
+    "image": null,
+    "summary": null,
+    "location": "Monastir, Benanne",
+    "url": null,
+    "profiles": []
+  },
+  "work": [
+    {
+      "company": "Xmall",
+      "position": "Mobile Developer / Full‑Stack Developer (PFE)",
+      "location": null,
+      "startDate": "2023-02",
+      "endDate": "2023-06",
+      "current": false,
+      "summary": null,
+      "highlights": []
+    },
+    {
+      "company": "EasyBank",
+      "position": "Backend Developer / Video Editor",
+      "location": null,
+      "startDate": "2023-11",
+      "endDate": "2025-06",
+      "current": false,
+      "summary": null,
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "ISITCOM, Hammem Sousse",
+      "degree": "Degree in Computer Science & Multimedia",
+      "field": "",
+      "startDate": "2022-09",
+      "endDate": "2024-07",
+      "score": null,
+      "summary": null,
+      "highlights": []
+    },
+    {
+      "institution": "EPI, Sahloul",
+      "degree": "Degree in Software Engineering",
+      "field": "",
+      "startDate": "2024-09",
+      "endDate": "2027-07",
+      "score": null,
+      "summary": null,
+      "highlights": []
+    },
+    {
+      "institution": "Lycée Sayada",
+      "degree": "Baccalaureate in Computer Science",
+      "field": "",
+      "startDate": "2021",
+      "endDate": null,
+      "score": null,
+      "summary": null,
+      "highlights": []
+    }
+  ],
+  "skills": [
+    "Angular",
+    "SpringBoot",
+    "DotNet",
+    "FastApi",
+    "NestJS",
+    "Symfony",
+    "Flutter"
+  ],
+  "languages": [
+    {
+      "language": "Arabic– Native",
+      "fluency": ""
+    },
+    {
+      "language": "French – Intermediate (B1)",
+      "fluency": ""
+    },
+    {
+      "language": "English – Advanced (C1)",
+      "fluency": ""
+    }
+  ],
+  "projects": [],
+  "certificates": [
+    {
+      "name": "Responsive Web Design – FreeCodeCamp",
+      "issuer": "",
+      "date": "2022-12",
+      "url": null
+    },
+    {
+      "name": "Introduction to Git – DataCamp",
+      "issuer": "",
+      "date": "2022-11",
+      "url": null
+    },
+    {
+      "name": "Foundations of Probability in Python – DataCamp",
+      "issuer": "",
+      "date": "2022-06",
+      "url": null
+    }
+  ],
+  "references": [],
+  "referencesMode": null,
+  "publications": [],
+  "awards": [],
+  "interests": [],
+  "volunteer": [],
+  "meta": {
+    "version": "1.2",
+    "canonical": "https://cv-analyser.local/extracted",
+    "lastModified": "2026-06-06",
+    "generator": "cv_analyser"
+  }
+}
